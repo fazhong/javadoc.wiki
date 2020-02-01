@@ -130,7 +130,3 @@
 </div> 
 
 </div> 
-
-<a id="wpdUserContentInfoAnchor" style="display:none;" rel="#wpdUserContentInfo" data-wpd-lity="">wpDiscuz</a>
-<div id="wpdUserContentInfo" style="overflow:auto;background:#FDFDF6;padding:20px;width:600px;max-width:100%;border-radius:6px;" class="lity-hide"></div>
-<div id="dmo1" style="display: none;">
