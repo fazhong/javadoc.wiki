@@ -111,19 +111,9 @@
 <p>通过这篇文章，我们使用deeplearning4j建立一个简单但是强大的神经网络。</p>
 <p>跟以前一样，本文的源代码可以在<a href="https://github.com/eugenp/tutorials/tree/master/deeplearning4j">GitHub</a>中找到。.</p>
 
-<span id="tve_leads_end_content" style="display: block; visibility: hidden; border: 1px solid transparent;"></span>
-<div class="after-post-widgets"><div data-sticky-weight="1" data-height-limit="" data-stickyness="sticky" class="after-post-content-widget"><span style="display:none;">Generic bottom</span> <div class="textwidget">
-</div>
-</div></div>
-<span id="ezoic-pub-ad-placeholder-119" class="ezoic-adpicker-ad"></span></section> 
+</section> 
  
 </article> 
-<div class="wpdiscuz_top_clearing"></div>
-<div id="wpdiscuz-loading-bar" class="wpdiscuz-loading-bar wpdiscuz-loading-bar-unauth"></div>
-<div class="code-block code-block-17" style="margin: 8px 0; clear: both;">
-
-<span id="ezoic-pub-ad-placeholder-112"></span></div>
-</div> 
 
 </div> 
 </div> 
